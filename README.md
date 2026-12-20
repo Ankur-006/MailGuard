@@ -287,7 +287,3 @@ Contributions are welcome! Here's how to get started:
 This project is built for the **Smart India Hackathon (SIH)** initiative. See [LICENSE](LICENSE) for details.
 
 ---
-
-<p align="center">
-  Made with ❤️ by <a href="https://github.com/Ankur-006">Ankur</a> & Team
-</p>

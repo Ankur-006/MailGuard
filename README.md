@@ -281,9 +281,3 @@ Contributions are welcome! Here's how to get started:
 - The app works in offline/fallback mode even without the backend — the client-side engine handles analysis
 
 ---
-
-## 📄 License
-
-This project is built for the **Smart India Hackathon (SIH)** initiative. See [LICENSE](LICENSE) for details.
-
----
